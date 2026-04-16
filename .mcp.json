@@ -1,0 +1,41 @@
+{
+	"mcpServers": {
+		"whatsapp": {
+			"command": "/opt/homebrew/bin/uv",
+			"args": [
+				"--directory",
+				"/Users/amit/github/amitkmr/handbook/.mcp/whatsapp-mcp/whatsapp-mcp-server",
+				"run",
+				"main.py"
+			]
+		},
+		"youtube-transcript": {
+			"command": "python3",
+			"args": [
+				".mcp/youtube_transcript_server.py"
+			],
+			"enabled": true
+		},
+		"apple-books-mcp": {
+			"command": "uvx",
+			"args": [
+				"apple-books-mcp@latest"
+			]
+		},
+		"google-calendar": {
+			"type": "http",
+			"url": "https://gcal.mcp.claude.com/mcp"
+		},
+		"gmail": {
+			"type": "http",
+			"url": "https://gmail.mcp.claude.com/mcp"
+		},
+		"gtasks": {
+			"type": "http",
+			"url": "https://n8n.toflow.ai/mcp/gtasks",
+			"headers": {
+				"token": "task@toto"
+			}
+		}
+	}
+}
